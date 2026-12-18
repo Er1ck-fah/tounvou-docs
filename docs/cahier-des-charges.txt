@@ -1,0 +1,37 @@
+-Rentré mensuelle -> A1-C1
+-Cours hebdomadaire 5/7
+-Les Evaluations internes fin de semaine (Samedi) 4/4 (A1-B1)
+-Un Evaluation de passation de niveau (Sythese de tout les examen hebdomadaire)
+-Chaque niveau duree 2 Mois
+-Les apprenants sont soumis comme candidats aux TELC ab B1
+-le passage au B2 n'est pas cond. d'un succes a l'exam TELC du B1
+-un examen est constitué de un/plusieurs module(s) en fonction de Evolution des cours
+-Les incription se font au debut de chaque mois
+-un Niveau peut avoir plusieur promo/cohorte
+-un Enseigant fait cours 5/5 et est aussi responsable de Niveau
+-Repetiteur 3/5
+-Formulaire d'inscription pour apprenant + frais d'inscription (Uniquement les nouveaux apprenants)
+-Le paiement de frais de formation peut se faire en plusieurs partie(max 4) au plus tard la fin du premier mois.
+-Les apprenants et personnel s'expriment en Francais/Allemand
+-Un Kit d'apprentissage est fournie apres chaque inscription/passage a un Niveau
+
+-importer les apprenants/niveau/promo
+Le centre a plusieurs campus 
+un campus est constitué de :
+
+-Coordonateur
+-Secretaire
+
+
+Adminstration/Supervision:
+-Admin
+-Directeur General
+-Cordo General
+
+
+stack ideal
+Frontend: React/Typescript
+Mobile: Flutter
+Backend: Go/Express
+BD: Mysql
+Docker/Git
