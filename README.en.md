@@ -10,6 +10,7 @@ Enrolment · Teaching · Finance · Reporting, in French and German
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-8.4-4479A1?logo=mysql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-compose-2496ED?logo=docker&logoColor=white)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 
 <img src="docs/screenshots/tableau-de-bord.png" alt="Dashboard" width="900">
 
@@ -34,6 +35,7 @@ Enrolment · Teaching · Finance · Reporting, in French and German
 - [Security](#security)
 - [Code layout](#code-layout)
 - [Documentation](#documentation)
+- [License](#license)
 
 ## The problem
 
@@ -206,3 +208,13 @@ scripts/             tests, backup, restore
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Architecture, security model, design decisions (FR) |
 | [docs/cahier-des-charges.txt](docs/cahier-des-charges.txt) | Requirements as stated by the school (FR) |
 | [CHANGELOG.md](CHANGELOG.md) | Release history (FR) |
+
+## License
+
+This documentation (text and screenshots) is released under the
+[Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)
+license ([full text](LICENSE)). You may share and adapt it, including for
+commercial purposes, provided you credit "Tounvou" and this repository and
+indicate any changes made.
+
+The Tounvou software itself is not covered by this license: its source code is private.

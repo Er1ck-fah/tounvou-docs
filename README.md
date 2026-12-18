@@ -10,6 +10,7 @@ Scolarité · Pédagogie · Finances · Pilotage, en français et en allemand
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-8.4-4479A1?logo=mysql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-compose-2496ED?logo=docker&logoColor=white)
+[![Licence: CC BY 4.0](https://img.shields.io/badge/Licence-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 
 <img src="docs/screenshots/tableau-de-bord.png" alt="Tableau de bord" width="900">
 
@@ -31,6 +32,7 @@ Scolarité · Pédagogie · Finances · Pilotage, en français et en allemand
 - [Sécurité](#sécurité)
 - [Organisation du code](#organisation-du-code)
 - [Documentation](#documentation)
+- [Licence](#licence)
 
 ## Le besoin
 
@@ -203,3 +205,14 @@ scripts/             tests, sauvegarde, restauration
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Architecture, modèle de sécurité, choix techniques |
 | [docs/cahier-des-charges.txt](docs/cahier-des-charges.txt) | Besoin exprimé par l'école |
 | [CHANGELOG.md](CHANGELOG.md) | Historique des évolutions |
+
+## Licence
+
+Cette documentation (textes et captures d'écran) est publiée sous licence
+[Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/deed.fr)
+([texte complet](LICENSE)). Vous pouvez la partager et l'adapter, y compris à des
+fins commerciales, à condition de citer « Tounvou » et ce dépôt, et d'indiquer
+les modifications effectuées.
+
+Le logiciel Tounvou lui-même n'est pas couvert par cette licence : son code
+source est privé.

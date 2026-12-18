@@ -10,6 +10,7 @@ Schulverwaltung · Unterricht · Finanzen · Steuerung, auf Französisch und Deu
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-8.4-4479A1?logo=mysql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-compose-2496ED?logo=docker&logoColor=white)
+[![Lizenz: CC BY 4.0](https://img.shields.io/badge/Lizenz-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 
 <img src="docs/screenshots/tableau-de-bord.png" alt="Dashboard" width="900">
 
@@ -35,6 +36,7 @@ Schulverwaltung · Unterricht · Finanzen · Steuerung, auf Französisch und Deu
 - [Sicherheit](#sicherheit)
 - [Code-Struktur](#code-struktur)
 - [Dokumentation](#dokumentation)
+- [Lizenz](#lizenz)
 
 ## Ausgangslage
 
@@ -213,3 +215,13 @@ scripts/             Tests, Sicherung, Wiederherstellung
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Architektur, Sicherheitsmodell, Designentscheidungen (FR) |
 | [docs/cahier-des-charges.txt](docs/cahier-des-charges.txt) | Anforderungen der Schule (FR) |
 | [CHANGELOG.md](CHANGELOG.md) | Änderungsprotokoll (FR) |
+
+## Lizenz
+
+Diese Dokumentation (Texte und Screenshots) steht unter der Lizenz
+[Creative Commons Namensnennung 4.0 International](https://creativecommons.org/licenses/by/4.0/deed.de)
+([vollständiger Text](LICENSE)). Sie dürfen sie teilen und bearbeiten, auch
+kommerziell, sofern Sie „Tounvou“ und dieses Repository nennen und Änderungen
+kenntlich machen.
+
+Die Software Tounvou selbst fällt nicht unter diese Lizenz: Ihr Quellcode ist privat.
